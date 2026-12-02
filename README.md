@@ -82,7 +82,7 @@ CORS_ORIGINS="http://localhost:5173"
 PORT=3000
 ```
 
-> ⚠️ **Nunca** subas el `.env` con claves reales a un repositorio. Usa `.env.example` para documentar las variables sin valores sensibles.
+> 
 
 ## Instalación y ejecución
 
